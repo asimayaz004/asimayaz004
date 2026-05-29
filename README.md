@@ -26,20 +26,20 @@
 ```zsh
 ╔══════════════════════════════════════════════════════════════════╗
 ║                                                                  ║
-║   NAME     →  kernel_kid                                        ║
-║   ROLE     →  CS Master's · Systems Engineer · Kernel Hacker    ║
-║   OS       →  Arch Linux (btw)                                  ║
-║   SHELL    →  zsh  [ configured with 47 aliases ]               ║
-║   EDITOR   →  vim  [ yes, I know how to exit ]                  ║
-║   STATUS   →  RUNNING  [ PID: 1337, nice: -20 ]                 ║
+║   NAME     →  kernel_kid                                         ║
+║   ROLE     →  CS Master's · Systems Engineer · Kernel Hacker     ║
+║   OS       →  Arch Linux (btw)                                   ║
+║   SHELL    →  zsh  [ configured with 47 aliases ]                ║
+║   EDITOR   →  vim  [ yes, I know how to exit ]                   ║
+║   STATUS   →  RUNNING  [ PID: 1337, nice: -20 ]                  ║
 ║                                                                  ║
-║   PASSIONS →  Kernel Internals · Schedulers · Algorithms        ║
-║             →  Linear Algebra · DevOps · Low-Level Python       ║
-║             →  Building tools nobody asked for but everyone     ║
-║                needs                                            ║
+║   PASSIONS →  Kernel Internals · Schedulers · Algorithms         ║
+║             →  Linear Algebra · DevOps · Low-Level Python        ║
+║             →  Building tools nobody asked for but everyone      ║
+║                needs                                             ║
 ║                                                                  ║
-║   QUOTE    →  "If it doesn't touch the kernel,                  ║
-║                is it even real code?"                           ║
+║   QUOTE    →  "If it doesn't touch the kernel,                   ║
+║                is it even real code?"                            ║
 ║                                                                  ║
 ╚══════════════════════════════════════════════════════════════════╝
 ```
