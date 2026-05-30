@@ -351,22 +351,6 @@ Load average: 3.14 3.14 3.14   Scheduler: CFS   Uptime: always
 
 ---
 
-<div align="center">
-
-## `$ git log --oneline --graph --all`
-
-<!-- To enable this snake, add the Platane/snk GitHub Action to your profile repo -->
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake" width="100%"
-    src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
-</div>
-
 <br>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
